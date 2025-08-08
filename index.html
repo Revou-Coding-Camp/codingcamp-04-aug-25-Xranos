@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+
+    <link rel="stylesheet" href="css\style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+
+<body >
+    <header class="flex flex-col text-center mb-5 mt-35">
+        <h1 class="text-3xl font-bold text-[#0f1d5c] rounded pb-3 ml-175 mr-175">To do List Web Application</h1>
+    </header>
+
+    
+    <main class="px-4 max-w-xl mx-auto">
+        <div class="bg-[#deecfa] border rounded border-[#deecfa]  pb-3">
+        <form>
+            <div class="flex justify-center mt-5 mb-5 gap-5">
+                <input type="text" id="todo-input" placeholder="Add a new to do" class="border border-[#0f1d5c] rounded px-2" ></input>
+                <input type="date" id="date-input" placeholder="Add a new date" class="border border-[#0f1d5c] rounded px-2" ></input>
+                <button type="button" onclick="validateForm()" id="add-todo-button" class="w-10 h-10 bg-[#152b8c] hover:bg-[#2449ed] rounded px-2 font-bold text-3xl text-white">+</button>
+            </div>
+        </form>
+
+        <section class="flex gap-5 mt-5 ml-13.5">
+            <button id="filter-button" onclick="filter()" class="bg-[#152b8c] hover:bg-[#2449ed] rounded px-2 text-lg text-white">Filter by newest</button>
+            <button id="delete-button" onclick="clearConf()" class="bg-[#911717] hover:bg-[#c21d1d] rounded px-2 text-lg text-white">Delete all</button>
+        </section>
+        </div>
+
+        <section id="todo-list" class="mt-5 gap-5">
+            <p class="text-gray-700">No to dos added yet</p>
+        </section>
+
+   
+    </main>
+
+    <footer class="fixed bottom-0 w-full p-4">
+        <p class="text-center font-bold text-white">To Do List Web App - By Ryan Frederick - 2025</p>
+        <p class="text-center text-sm text-gray-500">RevoU Mini Course Project</p>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
